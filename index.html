@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Hospital Dashboard</title>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>🏥 Hospital Management System</h1>
+
+    <!-- Form -->
+    <div class="form-box">
+      <input type="text" id="patientName" placeholder="Patient Name">
+      <input type="number" id="patientAge" placeholder="Age">
+
+      <select id="patientStatus">
+        <option value="Stable">Stable</option>
+        <option value="Critical">Critical</option>
+        <option value="Under Observation">Under Observation</option>
+      </select>
+
+      <button onclick="addPatient()">Add Patient</button>
+    </div>
+
+    <!-- Search Input -->
+    <input 
+      type="text" 
+      id="searchInput" 
+      placeholder="Search Patient By Name"
+      onkeyup="searchPatient()"
+    >
+
+    <!-- Table -->
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Age</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="patientList">
+        <!-- Patients will appear here -->
+      </tbody>
+    </table>
+
+  </div>
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+
+</body>
+</html>
